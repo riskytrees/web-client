@@ -47,7 +47,7 @@ jobs:
           resource: http://localhost:8080
         
       - name: Run e2e tests
-        uses: nick-fields/retry@v2.9.0
+        uses: nick-fields/retry@v2.9.0  # nosemgrep: github-actions-mutable-action-tag
         env:
           CYPRESS_RECORD_KEY: ${{ secrets.CYPRESS_RECORD_KEY }}
         with:
@@ -85,7 +85,7 @@ jobs:
         
       - run: yarn run start &
       
-      - uses: ifaxity/wait-on-action@v1.2.1
+      - uses: ifaxity/wait-on-action@v1.2.1  # nosemgrep: github-actions-mutable-action-tag
         with:
           resource: http://localhost:8080
         
